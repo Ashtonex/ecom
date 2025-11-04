@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ecom1-yohanne</string>
+    <string name="title_activity_main">ecom1-yohanne</string>
+    <string name="package_name">com.yohanne.ecom</string>
+    <string name="custom_url_scheme">com.yohanne.ecom</string>
+</resources>
